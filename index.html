@@ -46,10 +46,42 @@
     <p>An Android app that reads your bank and UPI SMS on your phone, sorts them into categories and shows what you
       spent. It has no internet permission: your messages and money never leave the phone.</p>
     <nav aria-label="Versions">
-      <a href="#v1-5">1.5</a><a href="#v1-4">1.4</a><a href="#v1-3">1.3</a><a href="#v1-2">1.2</a>
+      <a href="#v1-6">1.6</a><a href="#v1-5">1.5</a><a href="#v1-4">1.4</a><a href="#v1-3">1.3</a><a href="#v1-2">1.2</a>
       <a href="#v1-1">1.1</a><a href="#v1-0">1.0</a><a href="#update">How to update</a><a href="#privacy">Privacy</a>
     </nav>
   </header>
+
+  <section class="release" id="v1-6">
+    <h2>Version 1.6</h2>
+    <p class="meta">18 December 2026 · Install it over 1.5, as usual; no reinstall needed.</p>
+    <h3>New</h3>
+    <ul>
+      <li><b>Money habits choices.</b> Choose what counts as a small spend (₹50 to ₹1,000), and tell the app a payee is not recurring. In Settings › Display and review, and from a habit's details.</li>
+      <li><b>A weekly money review</b>, a trial until 31 January 2027. Join it in Settings › Trials: a page for the last complete week, its transactions, and a line in the evening summary.</li>
+      <li><b>Backups with a passphrase.</b> Every backup is encrypted, and an optional nightly copy goes to Documents › SMS Expense Tracker › Backups (the last seven are kept).</li>
+      <li><b>Card payments are transfers, never spending.</b> A card bill paid from your bank account, through any app, is linked to the card's own "payment received" message. Wallet top-ups and gift cards added to a balance are transfers too. Card bills say Paid in full, Minimum paid or Part paid.</li>
+      <li><b>Every message for a transaction</b> in one place: both sides of a transfer, a card payment, duplicates, and a refund with its purchase.</li>
+      <li><b>Settings, redesigned.</b> One list of pages, each saying what is on now. A setting Android has blocked says why and opens the fix. One place to choose the scan period, and a page that shows what the app has learnt, with Forget.</li>
+    </ul>
+    <h3>Better</h3>
+    <ul>
+      <li>Tags sit at the right edge under the amount, with an <b>Auto</b> tag for transactions the app counted for you.</li>
+      <li>Category choices are ordered by how often you use them, and a review card keeps its height between steps.</li>
+      <li>Card bills and Money habits follow the month you choose.</li>
+      <li>Clearer payee names from card slips, FASTag recharges and more.</li>
+      <li>At the largest text size, the bottom bar and buttons never break a word.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>Restored subcategories were not offered until a restart.</li>
+      <li>No haptic was felt on Confirm on many phones.</li>
+      <li>A detected account could be added more than once.</li>
+      <li>A FASTag recharge, an insurance claim notice or a gift card load waited in Review as income.</li>
+      <li>Some card spends were saved under the bank's name.</li>
+      <li>Settings said On while Android blocked them.</li>
+      <li>A credit card bill paid through an app counted as spending.</li>
+    </ul>
+  </section>
 
   <section class="release" id="v1-5">
     <h2>Version 1.5</h2>
